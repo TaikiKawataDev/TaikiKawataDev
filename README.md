@@ -1,16 +1,21 @@
-## Hi there 👋
+# TaikiKawata | 未経験から法人化を目指すエンジニア
 
-<!--
-**TaikiKawataDev/TaikiKawataDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2026年1月20日、未経験からエンジニアとしての挑戦を開始しました。
+フリーランス独立・法人化を目指しています。
 
-Here are some ideas to get you started:
+# ステータス
+- 開始日: 2026.01.20 (ソフトウェアエンジニア)
+- 目標: フリーランス独立 & 法人設立
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 学習・アウトプット
+- X: 毎日の進捗とマインドを発信中
+- Zenn: 技術的な備忘録
+- note: 独立までの軌跡をストーリーで公開
+
+# モットー
+"昨日の自分より1%成長する"
+"完璧よりも、継続を。"
+
+---
+📫 お気軽にフォロー・コンタクトください！
+[X (Twitter)](https://x.com/Taiki_kawataDev) | [note](準備中) | [Zenn](準備中)
